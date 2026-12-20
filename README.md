@@ -1,3 +1,3 @@
 # jornada-liga-Cari-Albarracin
 
-# Partido: Equipo de David 3 - 0 Rivales
+# Partido: Equipo de Neison 3 - 0 Rivales
